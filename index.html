@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fausto — Notas & Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">~/fausto</a></h1>
+    <nav>
+      <a href="#posts">Posts</a>
+      <a href="#sobre">Sobre</a>
+      <a href="https://github.com/seu-usuario" target="_blank">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre" class="intro">
+      <p>
+        Espaço pessoal para anotações técnicas sobre sistemas operacionais,
+        programação em baixo nível, Linux e projetos em andamento.
+      </p>
+    </section>
+
+    <section id="posts">
+      <h2>Publicações</h2>
+      <ul class="post-list">
+        <li>
+          <span class="date">2026-12-10</span>
+          <a href="#post-1">Configurando um servidor doméstico minimalista</a>
+        </li>
+        <li>
+          <span class="date">2026-11-28</span>
+          <a href="#post-2">Notas sobre arquitetura x86-64 e chamadas de sistema</a>
+        </li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- Exemplo de post na mesma página (você pode mover cada um para post1.html depois) -->
+    <article id="post-1">
+      <header class="post-header">
+        <h2>Configurando um servidor doméstico minimalista</h2>
+        <time datetime="2026-12-10">10 de dezembro de 2026</time>
+      </header>
+      <p>
+        Manter serviços próprios exige pouco hardware quando o foco é simplicidade.
+        Com um sistema base enxuto e roteamento direto, o consumo de memória fica
+        abaixo de 200 MB em repouso.
+      </p>
+      <pre><code># Exemplo de verificação de recursos
+free -h
+uname -sr</code></pre>
+    </article>
+
+    <article id="post-2">
+      <header class="post-header">
+        <h2>Notas sobre arquitetura x86-64 e chamadas de sistema</h2>
+        <time datetime="2026-11-28">28 de novembro de 2026</time>
+      </header>
+      <p>
+        Na convenção System V AMD64 ABI, os primeiros argumentos inteiros são
+        passados pelos registradores <code>rdi</code>, <code>rsi</code>,
+        <code>rdx</code>, <code>rcx</code>, <code>r8</code> e <code>r9</code>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <p>Hospedado no GitHub Pages • Feito com HTML e CSS puros.</p>
+  </footer>
+</body>
+</html>
